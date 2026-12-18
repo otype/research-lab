@@ -15,6 +15,7 @@
 - **Aktuelle Gegenbewegung:** Nach dem Wall-Street-Ausverkauf vom 5.11.2026 (siehe Paper "Wall-Street-Ausverkauf") stieg Gold kurzfristig auf **~$4.098/oz** (+0,9%) — klassische Safe-Haven-Reaktion.
 - **Wichtige Nuance:** Zentralbanken haben laut WGC-Stratege John Reade die **schwächeren Preise im Q3 gezielt zum Nachkaufen genutzt** — Käufe und Preisrückgang liefen teils parallel, nicht gegenläufig.
 - **Update 11.11.2026:** Polen hat sein **700-Tonnen-Ziel erreicht** (Notenbankchef Adam Glapiński, 5.11.) und schließt weitere Käufe nicht aus; **China** kaufte im Oktober weitere **25,8t** (24. Monat Folge, Reserven jetzt **78,30 Mio. oz / rund 2.435t**, SAFE-Daten vom 7.11.). Der Goldpreis stürzte am 10.11. wegen heißer US-Inflationsdaten und Fed-Zinserhöhungsängsten um **bis zu 2,8 % auf $4.017–4.028/oz**, erholte sich am 11.11. wieder auf **~$4.044–4.057/oz** — Details in Abschnitt 4.
+- **Update 7.12.2026:** **China** kaufte im November weitere **0,64 Mio. oz (~19,9t)** — **25. Monat in Folge**, Reserven laut SAFE/PBoC jetzt **78,94 Mio. oz (~2.455t)**; der Zukauf liegt unter dem Oktober-Wert (25,8t). Details in Abschnitt 5.
 
 ---
 
@@ -78,8 +79,16 @@
 
 ---
 
+## 5. Update 7. Dezember 2026: China kauft im 25. Monat in Folge — langsamer als im Oktober
+
+Laut offiziellen Reservedaten von SAFE/PBoC, veröffentlicht am 7.12.2026, stiegen die chinesischen Goldreserven Ende November von 78,30 auf **78,94 Mio. Feinunzen** — ein Zukauf von **0,64 Mio. oz (~19,9t)**, der **25. Monatsanstieg in Folge** (seit November 2024). Der Zukauf fiel damit kleiner aus als im Oktober (25,8t) und beendet eine Serie wachsender Monatskäufe. Der USD-Wert der Reserven sank auf 288,4 Mrd. USD (Oktober: 306,4 Mrd.), weil der Goldpreis im November nachgab — laut Caixin fiel Londoner Spot-Gold von rund $3.880 auf unter $3.630/oz (−6,4 %). Das World Gold Council nennt Reserve-Diversifizierung und Risikomanagement als Kerntreiber der Käufe ([PBoC/SAFE-Reservetabelle](https://www.pbc.gov.cn/diaochatongjisi/attachDir/2026/11/2026110709583918160.htm); [Renmin Ribao, 7.12.2026](http://finance.people.com.cn/n1/2026/1207/c1004-40847244.html); [Caixin, 7.12.2026](https://finance.caixin.com/2026-12-07/102512973.html)).
+
+*Hinweis zur Datenlage:* Die Tonnage ist eine Umrechnung der in Unzen gemeldeten Bestände (1 Mio. oz = 31,1035t); Quellen weichen daher um ein bis zwei Tonnen ab.
+
+---
+
 ## Fazit
 
 Die aktuelle Gold-Nachfrage wird von zwei Käufergruppen getragen, die unterschiedliche Motive haben: **Zentralbanken** (angeführt von Polen und China) kaufen strukturell und langfristig — als Teil eines De-Dollarisierungstrends und expliziter Reserve-Diversifizierung, teils gezielt bei schwächeren Preisen. **Institutionelle Investoren** über Gold-ETFs kaufen dagegen reaktiv auf geopolitische/fiskalische Unsicherheit — Q3 2026 war mit 31 Mrd. USD das stärkste Zufluss-Quartal überhaupt, angetrieben von Sorgen um Staatshaushalte und zuletzt verstärkt durch die Flucht aus dem KI-Aktien-Ausverkauf. Der Goldpreis selbst zeigt ein Jahr mit großer Bandbreite: vom Allzeithoch im Januar über einen Rückgang von rund einem Drittel bis zum Oktober-Tief, mit einer aktuellen, durch die Marktturbulenzen getriebenen Gegenbewegung — die strukturelle Nachfrage der Zentralbanken bleibt dabei laut WGC die wichtigste langfristige Preisstütze.
 
-*Recherche KI-unterstützt erzeugt am 06.11.2026, aktualisiert am 11.11.2026, für otype.*
+*Recherche KI-unterstützt erzeugt am 06.11.2026, aktualisiert am 07.12.2026, für otype.*
