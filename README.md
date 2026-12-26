@@ -54,7 +54,7 @@ Die Website wird direkt aus dem Hauptzweig `main` gebaut (GitHub Pages, Wurzelve
    ```
 
 2. **Recherchieren** mit Primärquellen und das Dokument `docs/YYYY-MM-<thema>.md` schreiben: Titel, Untertitel mit Datum, Methodik-Notiz, `## TL;DR`, Belegtabellen, `## Fazit`.
-3. **Seite anlegen:** `papers/<thema>-<jahr>/index.html`. Am einfachsten eine bestehende Seite kopieren, sie bringt das Design (dunkel, Kennzahlen-Raster, Zitat-Karten) mit, den Link zurück zur Übersicht und den Fuß mit Link zum Disclaimer.
+3. **Seite anlegen:** `papers/<thema>-<jahr>/index.html`. Am einfachsten eine bestehende Seite kopieren, sie bringt das Design (hell, Serifenschrift, Kennzahlen-Raster, Zitat-Karten) mit, den Link zurück zur Übersicht und den Fuß mit Link zum Disclaimer.
 4. **Startseite ergänzen:** in `index.html` oben in der Liste einen neuen Eintrag `<a class="paper" href="papers/<thema>-<jahr>/">…</a>` mit Kategorie, Datum, Quellen-Hinweis und einem kurzen Teaser.
 5. **Pull Request öffnen**, in der Beschreibung die Kernaussage des Papers zusammenfassen.
 
