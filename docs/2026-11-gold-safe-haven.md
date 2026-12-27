@@ -16,6 +16,7 @@
 - **Wichtige Nuance:** Zentralbanken haben laut WGC-Stratege John Reade die **schwächeren Preise im Q3 gezielt zum Nachkaufen genutzt** — Käufe und Preisrückgang liefen teils parallel, nicht gegenläufig.
 - **Update 11.11.2026:** Polen hat sein **700-Tonnen-Ziel erreicht** (Notenbankchef Adam Glapiński, 5.11.) und schließt weitere Käufe nicht aus; **China** kaufte im Oktober weitere **25,8t** (24. Monat Folge, Reserven jetzt **78,30 Mio. oz / rund 2.435t**, SAFE-Daten vom 7.11.). Der Goldpreis stürzte am 10.11. wegen heißer US-Inflationsdaten und Fed-Zinserhöhungsängsten um **bis zu 2,8 % auf $4.017–4.028/oz**, erholte sich am 11.11. wieder auf **~$4.044–4.057/oz** — Details in Abschnitt 4.
 - **Update 7.12.2026:** **China** kaufte im November weitere **0,64 Mio. oz (~19,9t)** — **25. Monat in Folge**, Reserven laut SAFE/PBoC jetzt **78,94 Mio. oz (~2.455t)**; der Zukauf liegt unter dem Oktober-Wert (25,8t). Details in Abschnitt 5.
+- **ETF-Flüsse November:** **−1,6 Mrd. USD** nach vier Zuflussmonaten, Bestand −21t auf **4.254t** ([WGC, 8.12.2026](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12)) — Details in Abschnitt 6.
 
 ---
 
@@ -87,8 +88,26 @@ Laut offiziellen Reservedaten von SAFE/PBoC, veröffentlicht am 7.12.2026, stieg
 
 ---
 
+## 6. ETF-Flüsse November 2026: Zuflussserie gerissen
+
+Veröffentlicht vom World Gold Council am 8.12.2026.
+
+| Kennzahl | November 2026 | Details | Quelle |
+|---|---|---|---|
+| **Globale Netto-Flüsse** | −1,6 Mrd. USD | Ende von vier Zuflussmonaten in Folge | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+| **Bestand / Vermögen** | 4.254t (−21t) | Verwaltetes Vermögen −7 % auf 502 Mrd. USD | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+| **Nordamerika** | −1,1 Mrd. USD | +1,2 Mrd. vom 1.–17.11., danach −2,4 Mrd. | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+| **Europa** | −709 Mio. USD | Frankreich führt die Abflüsse an; Deutschland 5. Zuflussmonat in Folge | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+| **Asien** | −5,7 Mio. USD | Indien +1 Mrd., Festland-China −984 Mio. | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+| **Übrige Regionen** | +255 Mio. USD | 5. Zuflussmonat in Folge | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+| **Jan.–Nov. 2026** | +40 Mrd. USD | Bestandsplus 225t | [WGC](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12) |
+
+**Einordnung:** Laut World Gold Council trieben höhere Zinserwartungen Renditen und Dollar; in der zweiten Monatshälfte wurde im Zuge der Tech-Turbulenzen wahrscheinlich auch Gold verkauft, um Liquidität zu beschaffen ([WGC, 8.12.2026](https://www.gold.org/goldhub/research/gold-etfs-holdings-and-flows/2026/12)).
+
+---
+
 ## Fazit
 
-Die aktuelle Gold-Nachfrage wird von zwei Käufergruppen getragen, die unterschiedliche Motive haben: **Zentralbanken** (angeführt von Polen und China) kaufen strukturell und langfristig — als Teil eines De-Dollarisierungstrends und expliziter Reserve-Diversifizierung, teils gezielt bei schwächeren Preisen. **Institutionelle Investoren** über Gold-ETFs kaufen dagegen reaktiv auf geopolitische/fiskalische Unsicherheit — Q3 2026 war mit 31 Mrd. USD das stärkste Zufluss-Quartal überhaupt, angetrieben von Sorgen um Staatshaushalte und zuletzt verstärkt durch die Flucht aus dem KI-Aktien-Ausverkauf. Der Goldpreis selbst zeigt ein Jahr mit großer Bandbreite: vom Allzeithoch im Januar über einen Rückgang von rund einem Drittel bis zum Oktober-Tief, mit einer aktuellen, durch die Marktturbulenzen getriebenen Gegenbewegung — die strukturelle Nachfrage der Zentralbanken bleibt dabei laut WGC die wichtigste langfristige Preisstütze.
+Die aktuelle Gold-Nachfrage wird von zwei Käufergruppen getragen, die unterschiedliche Motive haben: **Zentralbanken** (angeführt von Polen und China) kaufen strukturell und langfristig — als Teil eines De-Dollarisierungstrends und expliziter Reserve-Diversifizierung, teils gezielt bei schwächeren Preisen. **Institutionelle Investoren** über Gold-ETFs kaufen dagegen reaktiv auf geopolitische/fiskalische Unsicherheit — Q3 2026 war mit 31 Mrd. USD das stärkste Zufluss-Quartal überhaupt, angetrieben von Sorgen um Staatshaushalte und zuletzt verstärkt durch die Flucht aus dem KI-Aktien-Ausverkauf. Der Goldpreis selbst zeigt ein Jahr mit großer Bandbreite: vom Allzeithoch im Januar über einen Rückgang von rund einem Drittel bis zum Oktober-Tief, mit einer aktuellen, durch die Marktturbulenzen getriebenen Gegenbewegung — die strukturelle Nachfrage der Zentralbanken bleibt dabei laut WGC die wichtigste langfristige Preisstütze. Im November drehten die ETF-Flüsse ins Minus (−1,6 Mrd. USD): Kurzfristig war Gold dort auch Liquiditätsquelle.
 
-*Recherche KI-unterstützt erzeugt am 06.11.2026, aktualisiert am 07.12.2026, für otype.*
+*Recherche KI-unterstützt erzeugt am 06.11.2026, aktualisiert am 27.12.2026, für otype.*
